@@ -1,1 +1,59 @@
 /* You can add global styles to this file, and also import other style files */
+
+/* Importing Bootstrap SCSS file. */
+@import 'bootstrap/scss/bootstrap';
+
+/* --- COLOQUE ISSO NO ARQUIVO src/styles.scss --- */
+
+// 1. Varias WhatsApp
+:root {
+  --wa-green: #008069;
+  --wa-bg: #f0f2f5;
+  --wa-white: #ffffff;
+}
+
+// 2. Estilo do Modal (Forçando para o Global enxergar)
+.modal-content {
+  border-radius: 12px !important;
+  border: none !important;
+  overflow: hidden;
+}
+
+.modal-header {
+  background-color: var(--wa-green) !important;
+  color: white !important;
+  border: none !important;
+  
+  .modal-title {
+    font-weight: 500;
+  }
+}
+
+// 3. Estilo do Botão Enviar
+.btn-primary {
+  background-color: var(--wa-green) !important;
+  border-color: var(--wa-green) !important;
+  border-radius: 20px !important;
+  padding: 8px 25px !important;
+  font-weight: 600 !important;
+
+  &:hover {
+    background-color: #006b58 !important;
+  }
+  
+  &:disabled {
+    background-color: #c0d7d4 !important;
+    border-color: #c0d7d4 !important;
+  }
+}
+
+// 4. Input com foco verde
+.form-control:focus {
+  border-color: var(--wa-green) !important;
+  box-shadow: 0 0 0 0.25rem rgba(0, 128, 105, 0.25) !important;
+}
+
+// 5. Fundo da tela principal
+.bg-light {
+  background-color: var(--wa-bg) !important;
+}
